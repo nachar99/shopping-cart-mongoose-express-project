@@ -1,0 +1,21 @@
+{
+  "name": "shopping-cart-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "newman run Shopping-Cart-API.postman_collection.json",
+    "test:verbose": "newman run Shopping-Cart-API.postman_collection.json --reporters cli,json --reporter-json-export testResults.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.2"
+  }
+}
